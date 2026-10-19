@@ -4,7 +4,7 @@
       <img src="https://github.com/lohannsc.png" width="300" style="border-radius:50%"/>
     </td>
     <td valign="middle" style="padding-left:20px">
-          <h2>🌙 Lohanne Castro Oliveira 🧡​</h2>
+          <h2>🌙 Lohanne Castro Oliveira 🧡 ​</h2>
       <p>✦ Front-End Developer ✦</p>
       <p>📍 Palmas · TO · Brasil</p>
       <p>Estudante de Sistemas para Internet no IFTO (Palmas)</p>
